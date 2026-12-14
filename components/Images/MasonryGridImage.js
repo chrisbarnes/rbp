@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "./Image";
 
 export const MasonryGridImage = ({ image, preserveUrl }) => {
   if (!image) {

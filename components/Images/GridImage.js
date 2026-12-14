@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "./Image";
 
 export const GridImage = ({ image, preserveUrl, disableWrapperClasses }) => {
   if (!image) {

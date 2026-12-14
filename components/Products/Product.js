@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "../Images/Image";
 import { ContentfulRichText } from "../Typography/ContentfulRichText";
 
 export const Product = ({ image, heading, subHeading, content }) => {

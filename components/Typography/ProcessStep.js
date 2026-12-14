@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "../Images/Image";
 import { ProcessStepHeading } from "./ProcessStepHeading";
 import classNames from "clsx";
 

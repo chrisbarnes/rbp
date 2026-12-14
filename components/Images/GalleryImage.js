@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "./Image";
 import styles from "./GalleryImage.module.css";
 
 export const GalleryImage = ({ image, preserveUrl, ...rest }) => {

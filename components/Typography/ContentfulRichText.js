@@ -1,6 +1,6 @@
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
 import { BLOCKS, MARKS, INLINES } from "@contentful/rich-text-types";
-import Image from "next/image";
+import Image from "../Images/Image";
 
 export const ContentfulRichText = ({ content, altParagraph, altUl, altLink, altImage, altH3 }) => {
   const options = {
