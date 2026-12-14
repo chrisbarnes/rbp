@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import Image from "../components/Images/Image";
 import { Layout } from "../components/Layout/Layout";
 import { getPageBySlug, getPageNavigation } from "../lib/api";
 import { SectionIntro } from "../components/Typography/SectionIntro";

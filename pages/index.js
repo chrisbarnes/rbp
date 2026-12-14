@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import Image from "../components/Images/Image";
 import { Layout } from "../components/Layout/Layout";
 import { getPageNavigation, getHomepage } from "../lib/api";
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
