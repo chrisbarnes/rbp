@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "../Images/Image";
 import { ContentfulRichText } from "./ContentfulRichText";
 
 export const ImageCallout = ({ image, content }) => {
